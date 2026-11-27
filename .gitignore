@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+
+# Виртуальные окружения
+.venv/
+venv/
+env/
+
+# Сборка
+build/
+dist/
+
+# Локальные секреты и настройки
+.env
+.env.*
+!.env.example
+
+# Пользовательские данные, кеши и архивы
+user_data/
+cache/
+.cache/
+archives/
+admin_temp/
+admin_password.json
+admin.log
+*.log
+*.tmp
+*.temp
+*.bak
+*.zip
+*.7z
+*.rar
+.download-*
+.verify-*
+.hash-*
+.metadata-*
+.password-*
+
+# Сгенерированные скриншоты
+dashboard_*.png
+
+# Скачанный рабочий Excel; учебный образец в корне остаётся в проекте
+/Молочное_производство.xlsx
+f_0156afafadd28fcc.png
